@@ -1,1 +1,21 @@
 # List of all User Stories
+
+## Placing ships
+
+As a player,
+I want to be able to place ships on the board so that my opponent has a target.
+
+## Shooting ships
+
+As a player,
+I want to know if I hit or miss a ship so I know how well I am doing in the game.
+
+## Sinking ships
+
+As a player,
+I want to know if I have sunk one of my opponents ships so I have a sense of how well I am doing.
+
+## Surrender
+
+As a player,
+I want to know if my opponent has any more ships so I know if I have won.
