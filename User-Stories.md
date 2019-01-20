@@ -19,3 +19,11 @@ I want to know if I have sunk one of my opponents ships so I have a sense of how
 
 As a player,
 I want to know if my opponent has any more ships so I know if I have won.
+
+## Computer Plays Back
+
+As a player,
+I want the computer to place ships so I have someone to play against.
+
+As a player,
+I want the computer to attack my ships so that there is a challenge when playing.
