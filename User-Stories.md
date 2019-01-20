@@ -15,6 +15,9 @@ I want to know if I hit or miss a ship so I know how well I am doing in the game
 As a player,
 I want to know if I have sunk one of my opponents ships so I have a sense of how well I am doing.
 
+As a player,
+I want to know what ship I sunk so I know what ships I still need to sink.
+
 ## Surrender
 
 As a player,
