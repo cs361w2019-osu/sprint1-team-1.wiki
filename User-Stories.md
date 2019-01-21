@@ -19,6 +19,9 @@ Place multiple ships: Pass
 ## Shooting ships
 
 As a player,
+I want to know where the AI shot my board with either a hit or miss indicator so I know where the AI is guessing
+
+As a player,
 I want to know if I hit or miss a ship so I know how well I am doing in the game.
 
 As a player,
@@ -36,6 +39,9 @@ As a player,
 I want to have the screen clearly and permanently display mine and the enemy's sunken ships.
 
 ## Surrender
+
+As a player,
+I want to be able to surrender the game so that I can quit a game I don't think I'll win.
 
 As a player,
 I want to know if my opponent has any more ships so I know if I have won.
