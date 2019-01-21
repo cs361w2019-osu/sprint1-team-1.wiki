@@ -30,6 +30,9 @@ I want to know if I have sunk one of my opponents ships so I have a sense of how
 As a player,
 I want to know what ship I sunk so I know what ships I still need to sink.
 
+As a player,
+I want to have the screen clearly and permanently display mine and the enemy's sunken ships.
+
 ## Surrender
 
 As a player,
