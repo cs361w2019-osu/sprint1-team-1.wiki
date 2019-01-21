@@ -8,13 +8,13 @@ I want to be able to place ships on the board so that my opponent has a target.
 _This user story has been addressed with issue #1 (Placing ships as a user)_
 
 ### Acceptance tests
-Place ship outside bounds of grid: Fail
+Can't place ship outside bounds of grid: Pass
 
-Place ship overlapping another ship: Fail
+Can't place ship overlapping another ship: Pass
 
-Place ship in middle of board: Pass
+Can place ship in middle of board: Pass
 
-Place multiple ships: Pass
+Can place multiple ships: Pass
 
 ## Shooting ships
 
