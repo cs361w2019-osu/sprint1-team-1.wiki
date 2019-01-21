@@ -5,6 +5,8 @@
 As a player,
 I want to be able to place ships on the board so that my opponent has a target.
 
+_This user story has been addressed with issue #1 (Placing ships as a user)_
+
 ### Acceptance tests
 Place ship outside bounds of grid: Fail
 
