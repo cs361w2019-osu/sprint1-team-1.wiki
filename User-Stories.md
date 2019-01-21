@@ -5,6 +5,12 @@
 As a player,
 I want to be able to place ships on the board so that my opponent has a target.
 
+### Acceptance tests
+Place ship outside bounds of grid: Fail
+Place ship overlapping another ship: Fail
+Place ship in middle of board: Pass
+Place multiple ships: Pass
+
 ## Shooting ships
 
 As a player,
