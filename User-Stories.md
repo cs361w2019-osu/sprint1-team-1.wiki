@@ -19,6 +19,9 @@ Place multiple ships: Pass
 As a player,
 I want to know if I hit or miss a ship so I know how well I am doing in the game.
 
+As a player,
+I want to have permanent visual confirmation of a hit or miss so that I don't need to remember myself.
+
 ## Sinking ships
 
 As a player,
