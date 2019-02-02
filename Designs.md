@@ -4,3 +4,7 @@ Here are the designs that we came up with:
 ![](https://i.imgur.com/BjdK5NI.jpg)
 ![](https://i.imgur.com/jbDrRrP.jpg)
 ![](https://i.imgur.com/BJCZ4rN.jpg)
+
+[[images/yorkar_1.JPG]]
+[[images/yorkar_2.JPG]]
+[[images/yorkar_3.JPG]]
