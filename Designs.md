@@ -9,6 +9,6 @@ Here are the designs that we came up with:
 [[images/yorkar_2.JPG]]
 [[images/yorkar_3.JPG]]
 
-![](https://imgur.com/a/kJwvzM4)
-![](https://imgur.com/a/O5TCpDp)
-![](https://imgur.com/a/yje9R6A)
+![](https://i.imgur.com/ns43U62.jpg)
+![](https://i.imgur.com/V5X1h5j.jpg)
+![](https://i.imgur.com/75MBW6B.jpg)
