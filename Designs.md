@@ -12,3 +12,7 @@ Here are the designs that we came up with:
 ![](https://i.imgur.com/QUSFs0s.jpg)
 ![](https://i.imgur.com/3GOyNvn.jpg)
 ![](https://i.imgur.com/l2Ugo3U.jpg)
+
+![](https://imgur.com/rVzwhic.jpg)
+![](https://imgur.com/HO2lBDQ.jpg)
+![](https://imgur.com/F1OYv9s.jpg)
