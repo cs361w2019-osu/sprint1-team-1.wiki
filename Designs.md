@@ -9,7 +9,7 @@ Here are the designs that we came up with:
 
 3.
 ![](https://i.imgur.com/BJCZ4rN.jpg)
-- The hit icon looks good for this design
+- The hit icon looks good for this design (AY)
 
 4.
 [[images/yorkar_1.JPG]]
@@ -25,6 +25,7 @@ Here are the designs that we came up with:
 
 8. 
 ![](https://i.imgur.com/3GOyNvn.jpg)
+- The setup phase pop up would be good for placing ships, it might be harder to implement. (AY)
 
 9.
 ![](https://i.imgur.com/l2Ugo3U.jpg)
