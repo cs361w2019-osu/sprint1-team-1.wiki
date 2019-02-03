@@ -8,3 +8,7 @@ Here are the designs that we came up with:
 [[images/yorkar_1.JPG]]
 [[images/yorkar_2.JPG]]
 [[images/yorkar_3.JPG]]
+
+![](https://imgur.com/a/kJwvzM4)
+![](https://imgur.com/a/O5TCpDp)
+![](https://imgur.com/a/yje9R6A)
