@@ -9,7 +9,7 @@ Here are the designs that we came up with:
 
 3.
 ![](https://i.imgur.com/BJCZ4rN.jpg)
-- The hit icon looks good for this design (AY)
+- The hit icon looks good for this design. (AY)
 
 4.
 [[images/yorkar_1.JPG]]
@@ -38,3 +38,4 @@ Here are the designs that we came up with:
 
 12.
 ![](https://imgur.com/F1OYv9s.jpg)
+- The Ship icons above the board tracking where they have been hit is an interesting idea. (AY)
