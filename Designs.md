@@ -1,29 +1,38 @@
 We decided to make our new designs for laptops with a standard 16:9 screen.
 Here are the designs that we came up with:
+
 1.
 ![](https://i.imgur.com/BjdK5NI.jpg)
+
 2.
 ![](https://i.imgur.com/jbDrRrP.jpg)
+
 3.
 ![](https://i.imgur.com/BJCZ4rN.jpg)
 
 4.
 [[images/yorkar_1.JPG]]
+
 5.
 [[images/yorkar_2.JPG]]
+
 6.
 [[images/yorkar_3.JPG]]
 
 7.
 ![](https://i.imgur.com/QUSFs0s.jpg)
+
 8. 
 ![](https://i.imgur.com/3GOyNvn.jpg)
+
 9.
 ![](https://i.imgur.com/l2Ugo3U.jpg)
 
 10.
 ![](https://imgur.com/rVzwhic.jpg)
+
 11.
 ![](https://imgur.com/HO2lBDQ.jpg)
+
 12.
 ![](https://imgur.com/F1OYv9s.jpg)
