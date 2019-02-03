@@ -9,6 +9,7 @@ Here are the designs that we came up with:
 
 3.
 ![](https://i.imgur.com/BJCZ4rN.jpg)
+- The hit icon looks good for this design
 
 4.
 [[images/yorkar_1.JPG]]
