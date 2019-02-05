@@ -16,7 +16,7 @@ Here are the designs that we came up with:
 
 5.
 [[images/yorkar_2.JPG]]
-
+- I like the idea of having text showing the user # of hits (LP)
 6.
 [[images/yorkar_3.JPG]]
 
@@ -26,6 +26,7 @@ Here are the designs that we came up with:
 8. 
 ![](https://i.imgur.com/3GOyNvn.jpg)
 - The setup phase pop up would be good for placing ships, it might be harder to implement. (AY)
+- The modal seems like a great way of adding ships and giving more space for gameplay. (LP)
 
 9.
 ![](https://i.imgur.com/l2Ugo3U.jpg)
