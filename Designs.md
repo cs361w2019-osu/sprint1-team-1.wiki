@@ -6,6 +6,7 @@ Here are the designs that we came up with:
 
 2.
 ![](https://i.imgur.com/jbDrRrP.jpg)
+- I like the hover idea as well as showing the ship as an image instead of three solid blocks. (LP)
 
 3.
 ![](https://i.imgur.com/BJCZ4rN.jpg)
