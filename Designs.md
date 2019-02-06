@@ -48,3 +48,4 @@ Here are the designs that we came up with:
 
 Votes:
 - (LP) I vote to use the layout of #12, with the modal of #8, with the text scoring of #5, and the ship icon of #2. 
+- (AY) I agree with LP's proposed design. These elements combined will make the best design.
