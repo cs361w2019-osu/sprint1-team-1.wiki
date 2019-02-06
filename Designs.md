@@ -43,10 +43,13 @@ Here are the designs that we came up with:
 - The Ship icons above the board tracking where they have been hit is an interesting idea. (AY)
 
 
+Top 3 Designs:
+- #8: We chose this design because the modal is a great way to manage the amount of information displayed on the screen at any given time
+- #12: The side-by-side layout of this game optimizes the limited space on a laptop screen. It occupies a lot of the screen so there isn't wasted space.
+- #2: The ship icons from this design make it clear where each of the user's ships are.
 
 
-
-Votes:
+Final Design:
 - (LP) I vote to use the layout of #12, with the modal of #8, with the text scoring of #5, and the ship icon of #2. 
 - (AY) I agree with LP's proposed design. These elements combined will make the best design.
 - (JD) Yeah, it's what we discussed in class.
