@@ -41,3 +41,10 @@ Here are the designs that we came up with:
 12.
 ![](https://imgur.com/F1OYv9s.jpg)
 - The Ship icons above the board tracking where they have been hit is an interesting idea. (AY)
+
+
+
+
+
+Votes:
+- (LP) I vote to use the layout of #12, with the modal of #8, with the text scoring of #5, and the ship icon of #2. 
