@@ -54,3 +54,6 @@ Final Design:
 - (AY) I agree with LP's proposed design. These elements combined will make the best design.
 - (JD) Yeah, it's what we discussed in class.
 - (AR) I also agree with Luke. I really like the idea of having a modal for ship selection.
+![](https://i.imgur.com/7lb3K2K.jpg?1)
+![](https://i.imgur.com/bQIyRvg.jpg?1)
+![](https://i.imgur.com/Q4Xb0Px.jpg?1)
