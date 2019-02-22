@@ -14,7 +14,15 @@ When the player hits an opponents ship, the ship tracker above the board should 
 
 # Captains Quarters
 
+As a player, I want a captain's quarter's square for each ship that takes two attacks to damage and will sink the ship once it is destroyed.
+
+## Clarification
+
+
+
 ## Confirmation
+
+When the opponent shoots a player's captain's quarters, the ship will be intact. If they shoot it again the entire ship will be marked as "SUNK"
 
 # Sonar
 
