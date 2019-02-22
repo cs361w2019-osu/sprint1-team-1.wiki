@@ -20,4 +20,18 @@ When the player hits an opponents ship, the ship tracker above the board should 
 
 As a player, I want to place a sonar beacon so I can find where my opponent's ships are.
 
+## Clarification
+
+A player can only use a sonar after they have sunk an enemy ship.
+
+A sonar will check every square within 2 of the center (not using diagonal movement).
+
+Squares with ships will be highlighted to show that there is something there but it hasn't been targeted yet.
+
 ## Confirmation
+
+A player will not be able to use sonar until they have sunk an enemy ship.
+
+It successfully marks where enemy ships are in the burst. 
+
+It doesn't count as an attack. For example the opponent won't shoot at the player's board when a sonar is used and the place a sonar is used won't be marked as an attack. This allows the player to attack after using their sonar. 
