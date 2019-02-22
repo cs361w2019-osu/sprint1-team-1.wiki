@@ -18,11 +18,15 @@ As a player, I want a captain's quarter's square for each ship that takes two at
 
 ## Clarification
 
+When the captain's quarters is shot the first time, it will need to take damage but still be targetable. Code will need to be modified to allow the same location to be shot twice. 
 
+When the captain's quarters is destroyed the entire ship must be destroyed and the player needs to be informed correctly. 
 
 ## Confirmation
 
-When the opponent shoots a player's captain's quarters, the ship will be intact. If they shoot it again the entire ship will be marked as "SUNK"
+When the opponent shoots a player's captain's quarters, the ship will be intact. If they shoot it again the entire ship will be marked as "SUNK".
+
+When the player shoots the opponent's captain's quarters, the location will take damage but can be shot again. If it is shot a second time it will sink the entire ship. 
 
 # Sonar
 
