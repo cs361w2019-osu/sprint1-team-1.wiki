@@ -12,4 +12,4 @@ image
 
 ## Sequence Diagram (after)
 
-image
+![Untitled Diagram](https://user-images.githubusercontent.com/41206229/54065379-fa511200-41d4-11e9-9bf7-f4cf9e991b1a.png)
