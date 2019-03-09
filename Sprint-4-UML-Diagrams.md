@@ -4,7 +4,7 @@ image
 
 ## Class Diagram (after)
 
-image
+[[images/class_diagram_after.JPG]]
 
 ## State Diagram (after)
 
